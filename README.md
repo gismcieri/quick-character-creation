@@ -4,7 +4,8 @@ A phone-friendly web page that helps new players make a level 1 Dungeons & Drago
 
 **Open it:** https://gismcieri.github.io/quick-character-creation/
 
-- Six short steps, with all the math done for you
+- Seven short steps, with all the math done for you
+- Balanced ability scores, or roll for them with digital or real dice
 - Tracks health, spells and abilities during the game
 - "Send to DM" shares the card and a backup code
 - No accounts, no tracking. Heroes are saved only in the player's own browser
