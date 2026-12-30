@@ -1,6 +1,6 @@
 # Quick Character Creation
 
-A single-page app for making and playing level 1 D&D heroes on a phone. Hosted on GitHub Pages from `main`, root folder.
+A single-page app for making and playing level 1 and 2 D&D heroes on a phone. Hosted on GitHub Pages from `main`, root folder.
 
 ## How it is set up
 - Everything is in `index.html`: styles, then the script, then built-in fonts at the very bottom. No build step, no libraries, no network requests. Keep it that way.
@@ -9,7 +9,10 @@ A single-page app for making and playing level 1 D&D heroes on a phone. Hosted o
 - The font block at the bottom is very long base64 text. Don't read or edit it.
 
 ## Rules choices
-- Simplified 5e, level 1, proficiency bonus +2.
+- Simplified 5e, levels 1 and 2, proficiency bonus +2.
+- Heroes start at level 1. The Level up button on the Story tab takes them to 2. What each class gains is in `levelTwo` in the class data.
+- `hero.better` holds the skills chosen at level 2. Changing class, style, species, background or skills goes back to level 1, because the level 2 choices depend on them.
+- Heroes and codes saved without a `level` are level 1. Test that a hero saved in the last version is unchanged after a refresh before every push.
 - Each class style has balanced ability scores: 17, 14, 14, 12, 10, 8. Background bonuses are already included.
 - Players can roll instead: in the app (`digital`) or with real dice (`own`). `getScores()` puts the rolls in the same best-to-worst order as the balanced scores, then adds +2 to the highest and +1 to the third.
 - Digital rolls are one try only, on purpose. Players can always switch back to balanced.
